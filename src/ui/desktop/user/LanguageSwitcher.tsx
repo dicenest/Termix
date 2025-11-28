@@ -11,6 +11,7 @@ import { Globe } from "lucide-react";
 
 const languages = [
   { code: "en", name: "English", nativeName: "English" },
+  { code: "koKR", name: "Korean", nativeName: "한국어" },
   { code: "zh", name: "Chinese", nativeName: "中文" },
   { code: "de", name: "German", nativeName: "Deutsch" },
   {
